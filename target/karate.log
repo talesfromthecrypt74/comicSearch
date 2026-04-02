@@ -1,0 +1,360 @@
+16:02:42.550 [main]  INFO  com.intuit.karate - Karate version: 1.5.2.RC4
+16:02:42.897 [main]  INFO  c.intuit.karate.core.FeatureRuntime - found scenario at line: 10
+16:02:43.829 [main]  DEBUG com.intuit.karate.shell.Command - found / verified free local port: 9515
+16:02:43.831 [chromedriver_1775163763823]  DEBUG c.i.k.d.chromedriver_1775163763823 - command: [C:\browserDrivers\chromedriver.exe, --port=9515, --user-data-dir=C:\Users\jessem\xBay\target\chromedriver_1775163763823], working dir: target\chromedriver_1775163763823
+16:02:43.836 [main]  DEBUG c.i.k.d.chromedriver_1775163763823 - poll attempt #0 for port to be ready - localhost:9515
+16:02:43.869 [chromedriver_1775163763823-out]  DEBUG c.i.k.d.chromedriver_1775163763823 - Starting ChromeDriver 146.0.7680.153 (85fd829a1b2049479ead5ed578f5ed105a094fe4-refs/branch-heads/7680@{#2745}) on port 9515
+16:02:43.870 [chromedriver_1775163763823-out]  DEBUG c.i.k.d.chromedriver_1775163763823 - Only local connections are allowed.
+16:02:43.870 [chromedriver_1775163763823-out]  DEBUG c.i.k.d.chromedriver_1775163763823 - Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+16:02:43.874 [chromedriver_1775163763823-out]  DEBUG c.i.k.d.chromedriver_1775163763823 - ChromeDriver was started successfully on port 9515.
+16:02:44.095 [main]  DEBUG c.i.k.d.chromedriver_1775163763823 - poll attempt #1 for port to be ready - localhost:9515
+16:02:44.380 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:9515/session
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 45
+1 > Host: localhost:9515
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"capabilities":{"acceptInsecureCerts":true}}
+
+16:02:45.105 [main]  DEBUG com.intuit.karate - response time in milliseconds: 722
+1 < 200
+1 < Content-Length: 907
+1 < Content-Type: application/json; charset=utf-8
+1 < cache-control: no-cache
+{"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"146.0.7680.154","chrome":{"chromedriverVersion":"146.0.7680.153 (85fd829a1b2049479ead5ed578f5ed105a094fe4-refs/branch-heads/7680@{#2745})","userDataDir":"C:\\Users\\jessem\\AppData\\Local\\Temp\\scoped_dir18388_299239748"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:61147"},"goog:processID":59036,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"0d3ec1abdcb74dd57e3b74d1741b5297"}}
+
+16:02:45.110 [main]  DEBUG c.intuit.karate.driver.DriverOptions - init session id: 0d3ec1abdcb74dd57e3b74d1741b5297
+16:02:45.230 [main]  DEBUG com.intuit.karate - request:
+2 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/url
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 255
+2 > Host: localhost:9515
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+{"url":"https:\/\/www.ebay.com\/sch\/i.html?_nkw=comic&_sacat=0&_from=R40&LH_BIN=1&_sop=10&Era=Golden%2520Age%2520%25281938%252D55%2529%7CSilver%2520Age%2520%25281956%252D69%2529%7CBronze%2520Age%2520%25281970%252D83%2529&_dcat=259104&rt=nc&LH_PrefLoc=1"}
+
+16:02:45.788 [main]  DEBUG com.intuit.karate - response time in milliseconds: 558
+2 < 200
+2 < Content-Length: 14
+2 < Content-Type: application/json; charset=utf-8
+2 < cache-control: no-cache
+{"value":null}
+
+16:02:47.403 [main]  DEBUG com.intuit.karate - request:
+3 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/window/fullscreen
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 2
+3 > Host: localhost:9515
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+3 > Accept-Encoding: gzip,deflate
+{}
+
+16:02:48.206 [main]  DEBUG com.intuit.karate - response time in milliseconds: 802
+3 < 200
+3 < Content-Length: 49
+3 < Content-Type: application/json; charset=utf-8
+3 < cache-control: no-cache
+{"value":{"height":864,"width":1536,"x":0,"y":0}}
+
+16:02:48.210 [main]  DEBUG com.intuit.karate - request:
+4 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+4 > Content-Type: application/json; charset=UTF-8
+4 > Content-Length: 60
+4 > Host: localhost:9515
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+4 > Accept-Encoding: gzip,deflate
+{"script":"return document.body.style.zoom='85%'","args":[]}
+
+16:02:48.261 [main]  DEBUG com.intuit.karate - response time in milliseconds: 51
+4 < 200
+4 < Content-Length: 15
+4 < Content-Type: application/json; charset=utf-8
+4 < cache-control: no-cache
+{"value":"85%"}
+
+16:02:49.266 [main]  DEBUG com.intuit.karate - request:
+5 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 53
+5 > Host: localhost:9515
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+5 > Accept-Encoding: gzip,deflate
+{"script":"return window.scrollBy(0, 480)","args":[]}
+
+16:02:49.274 [main]  DEBUG com.intuit.karate - response time in milliseconds: 8
+5 < 200
+5 < Content-Length: 14
+5 < Content-Type: application/json; charset=utf-8
+5 < cache-control: no-cache
+{"value":null}
+
+16:03:04.278 [main]  DEBUG com.intuit.karate - request:
+6 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+6 > Content-Type: application/json; charset=UTF-8
+6 > Content-Length: 51
+6 > Host: localhost:9515
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+6 > Accept-Encoding: gzip,deflate
+{"script":"return window.scrollTo(0, 0)","args":[]}
+
+16:03:04.297 [main]  DEBUG com.intuit.karate - response time in milliseconds: 19
+6 < 200
+6 < Content-Length: 14
+6 < Content-Type: application/json; charset=utf-8
+6 < cache-control: no-cache
+{"value":null}
+
+16:03:04.299 [main]  DEBUG com.intuit.karate - request:
+7 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/refresh
+7 > Content-Type: application/json; charset=UTF-8
+7 > Content-Length: 2
+7 > Host: localhost:9515
+7 > Connection: Keep-Alive
+7 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+7 > Accept-Encoding: gzip,deflate
+{}
+
+16:03:04.724 [main]  DEBUG com.intuit.karate - response time in milliseconds: 424
+7 < 200
+7 < Content-Length: 14
+7 < Content-Type: application/json; charset=utf-8
+7 < cache-control: no-cache
+{"value":null}
+
+16:03:05.237 [main]  DEBUG com.intuit.karate - request:
+8 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/window/fullscreen
+8 > Content-Type: application/json; charset=UTF-8
+8 > Content-Length: 2
+8 > Host: localhost:9515
+8 > Connection: Keep-Alive
+8 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+8 > Accept-Encoding: gzip,deflate
+{}
+
+16:03:09.716 [main]  DEBUG com.intuit.karate - response time in milliseconds: 4478
+8 < 500
+8 < Content-Length: 1269
+8 < Content-Type: application/json; charset=utf-8
+8 < cache-control: no-cache
+{"value":{"error":"unknown error","message":"unknown error: failed to change window state to 'fullscreen', current state is 'normal'\n  (Session info: chrome=146.0.7680.154)","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fdb7d]\n\tchromedriver!(No symbol) [0x7ff7b80d97b8]\n\tchromedriver!(No symbol) [0x7ff7b80d7a0f]\n\tchromedriver!(No symbol) [0x7ff7b80d8a88]\n\tchromedriver!(No symbol) [0x7ff7b81bd91f]\n\tchromedriver!(No symbol) [0x7ff7b818069a]\n\tchromedriver!(No symbol) [0x7ff7b81a45af]\n\tchromedriver!(No symbol) [0x7ff7b8149a18]\n\tchromedriver!(No symbol) [0x7ff7b814a8f3]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c634+1db74]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c7e6+1dd26]\n\tchromedriver!GetHandleVerifier [0x7ff7b8381387+28c7]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}
+
+16:03:09.718 [main]  WARN  com.intuit.karate - http response code: 500, response: {"value":{"error":"unknown error","message":"unknown error: failed to change window state to 'fullscreen', current state is 'normal'\n  (Session info: chrome=146.0.7680.154)","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fdb7d]\n\tchromedriver!(No symbol) [0x7ff7b80d97b8]\n\tchromedriver!(No symbol) [0x7ff7b80d7a0f]\n\tchromedriver!(No symbol) [0x7ff7b80d8a88]\n\tchromedriver!(No symbol) [0x7ff7b81bd91f]\n\tchromedriver!(No symbol) [0x7ff7b818069a]\n\tchromedriver!(No symbol) [0x7ff7b81a45af]\n\tchromedriver!(No symbol) [0x7ff7b8149a18]\n\tchromedriver!(No symbol) [0x7ff7b814a8f3]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c634+1db74]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c7e6+1dd26]\n\tchromedriver!GetHandleVerifier [0x7ff7b8381387+28c7]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}, request: POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/window/fullscreen
+16:03:09.721 [main]  DEBUG com.intuit.karate - request:
+9 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+9 > Content-Type: application/json; charset=UTF-8
+9 > Content-Length: 60
+9 > Host: localhost:9515
+9 > Connection: Keep-Alive
+9 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+9 > Accept-Encoding: gzip,deflate
+{"script":"return document.body.style.zoom='85%'","args":[]}
+
+16:03:09.729 [main]  DEBUG com.intuit.karate - response time in milliseconds: 7
+9 < 200
+9 < Content-Length: 15
+9 < Content-Type: application/json; charset=utf-8
+9 < cache-control: no-cache
+{"value":"85%"}
+
+16:03:10.742 [main]  DEBUG com.intuit.karate - request:
+10 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+10 > Content-Type: application/json; charset=UTF-8
+10 > Content-Length: 53
+10 > Host: localhost:9515
+10 > Connection: Keep-Alive
+10 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+10 > Accept-Encoding: gzip,deflate
+{"script":"return window.scrollBy(0, 480)","args":[]}
+
+16:03:10.748 [main]  DEBUG com.intuit.karate - response time in milliseconds: 5
+10 < 200
+10 < Content-Length: 14
+10 < Content-Type: application/json; charset=utf-8
+10 < cache-control: no-cache
+{"value":null}
+
+16:03:25.764 [main]  DEBUG com.intuit.karate - request:
+11 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+11 > Content-Type: application/json; charset=UTF-8
+11 > Content-Length: 51
+11 > Host: localhost:9515
+11 > Connection: Keep-Alive
+11 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+11 > Accept-Encoding: gzip,deflate
+{"script":"return window.scrollTo(0, 0)","args":[]}
+
+16:03:25.778 [main]  DEBUG com.intuit.karate - response time in milliseconds: 13
+11 < 200
+11 < Content-Length: 14
+11 < Content-Type: application/json; charset=utf-8
+11 < cache-control: no-cache
+{"value":null}
+
+16:03:25.779 [main]  DEBUG com.intuit.karate - request:
+12 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/refresh
+12 > Content-Type: application/json; charset=UTF-8
+12 > Content-Length: 2
+12 > Host: localhost:9515
+12 > Connection: Keep-Alive
+12 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+12 > Accept-Encoding: gzip,deflate
+{}
+
+16:03:26.210 [main]  DEBUG com.intuit.karate - response time in milliseconds: 430
+12 < 200
+12 < Content-Length: 14
+12 < Content-Type: application/json; charset=utf-8
+12 < cache-control: no-cache
+{"value":null}
+
+16:03:26.723 [main]  DEBUG com.intuit.karate - request:
+13 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/window/fullscreen
+13 > Content-Type: application/json; charset=UTF-8
+13 > Content-Length: 2
+13 > Host: localhost:9515
+13 > Connection: Keep-Alive
+13 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+13 > Accept-Encoding: gzip,deflate
+{}
+
+16:03:28.351 [main]  DEBUG com.intuit.karate - response time in milliseconds: 1627
+13 < 200
+13 < Content-Length: 49
+13 < Content-Type: application/json; charset=utf-8
+13 < cache-control: no-cache
+{"value":{"height":864,"width":1536,"x":0,"y":0}}
+
+16:03:28.354 [main]  DEBUG com.intuit.karate - request:
+14 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+14 > Content-Type: application/json; charset=UTF-8
+14 > Content-Length: 60
+14 > Host: localhost:9515
+14 > Connection: Keep-Alive
+14 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+14 > Accept-Encoding: gzip,deflate
+{"script":"return document.body.style.zoom='85%'","args":[]}
+
+16:03:28.715 [main]  DEBUG com.intuit.karate - response time in milliseconds: 360
+14 < 200
+14 < Content-Length: 15
+14 < Content-Type: application/json; charset=utf-8
+14 < cache-control: no-cache
+{"value":"85%"}
+
+16:03:29.721 [main]  DEBUG com.intuit.karate - request:
+15 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+15 > Content-Type: application/json; charset=UTF-8
+15 > Content-Length: 53
+15 > Host: localhost:9515
+15 > Connection: Keep-Alive
+15 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+15 > Accept-Encoding: gzip,deflate
+{"script":"return window.scrollBy(0, 480)","args":[]}
+
+16:03:29.735 [main]  DEBUG com.intuit.karate - response time in milliseconds: 13
+15 < 200
+15 < Content-Length: 14
+15 < Content-Type: application/json; charset=utf-8
+15 < cache-control: no-cache
+{"value":null}
+
+16:03:44.745 [main]  DEBUG com.intuit.karate - request:
+16 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+16 > Content-Type: application/json; charset=UTF-8
+16 > Content-Length: 51
+16 > Host: localhost:9515
+16 > Connection: Keep-Alive
+16 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+16 > Accept-Encoding: gzip,deflate
+{"script":"return window.scrollTo(0, 0)","args":[]}
+
+16:03:44.749 [chromedriver_1775163763823-out]  DEBUG c.i.k.d.chromedriver_1775163763823 - [1775163824.749][WARNING]: Processing messages while being disconnected
+16:03:44.750 [chromedriver_1775163763823-out]  DEBUG c.i.k.d.chromedriver_1775163763823 - [1775163824.749][WARNING]: Processing messages while being disconnected
+16:03:44.750 [chromedriver_1775163763823-out]  DEBUG c.i.k.d.chromedriver_1775163763823 - [1775163824.749][SEVERE]: Unable to receive message from renderer
+16:03:44.827 [main]  DEBUG com.intuit.karate - response time in milliseconds: 81
+16 < 404
+16 < Content-Length: 1323
+16 < Content-Type: application/json; charset=utf-8
+16 < cache-control: no-cache
+{"value":{"error":"invalid session id","message":"invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: Unable to receive message from renderer\n  (Session info: chrome=146.0.7680.154)","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fdb7d]\n\tchromedriver!(No symbol) [0x7ff7b80ea429]\n\tchromedriver!(No symbol) [0x7ff7b80ea111]\n\tchromedriver!(No symbol) [0x7ff7b80e8ed6]\n\tchromedriver!(No symbol) [0x7ff7b810f456]\n\tchromedriver!(No symbol) [0x7ff7b8187b10]\n\tchromedriver!(No symbol) [0x7ff7b81a3eb2]\n\tchromedriver!(No symbol) [0x7ff7b8149a18]\n\tchromedriver!(No symbol) [0x7ff7b814a8f3]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c634+1db74]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c7e6+1dd26]\n\tchromedriver!GetHandleVerifier [0x7ff7b8381387+28c7]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}
+
+16:03:44.828 [main]  WARN  com.intuit.karate - http response code: 404, response: {"value":{"error":"invalid session id","message":"invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: Unable to receive message from renderer\n  (Session info: chrome=146.0.7680.154)","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fdb7d]\n\tchromedriver!(No symbol) [0x7ff7b80ea429]\n\tchromedriver!(No symbol) [0x7ff7b80ea111]\n\tchromedriver!(No symbol) [0x7ff7b80e8ed6]\n\tchromedriver!(No symbol) [0x7ff7b810f456]\n\tchromedriver!(No symbol) [0x7ff7b8187b10]\n\tchromedriver!(No symbol) [0x7ff7b81a3eb2]\n\tchromedriver!(No symbol) [0x7ff7b8149a18]\n\tchromedriver!(No symbol) [0x7ff7b814a8f3]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c634+1db74]\n\tchromedriver!GetHandleVerifier [0x7ff7b839c7e6+1dd26]\n\tchromedriver!GetHandleVerifier [0x7ff7b8381387+28c7]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}, request: POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+16:03:44.830 [main]  DEBUG com.intuit.karate - request:
+17 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/refresh
+17 > Content-Type: application/json; charset=UTF-8
+17 > Content-Length: 2
+17 > Host: localhost:9515
+17 > Connection: Keep-Alive
+17 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+17 > Accept-Encoding: gzip,deflate
+{}
+
+16:03:44.997 [main]  DEBUG com.intuit.karate - response time in milliseconds: 166
+17 < 404
+17 < Content-Length: 962
+17 < Content-Type: application/json; charset=utf-8
+17 < cache-control: no-cache
+{"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}
+
+16:03:44.997 [main]  WARN  com.intuit.karate - http response code: 404, response: {"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}, request: POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/refresh
+16:03:45.512 [main]  DEBUG com.intuit.karate - request:
+18 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/window/fullscreen
+18 > Content-Type: application/json; charset=UTF-8
+18 > Content-Length: 2
+18 > Host: localhost:9515
+18 > Connection: Keep-Alive
+18 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+18 > Accept-Encoding: gzip,deflate
+{}
+
+16:03:45.513 [main]  DEBUG com.intuit.karate - response time in milliseconds: 1
+18 < 404
+18 < Content-Length: 962
+18 < Content-Type: application/json; charset=utf-8
+18 < cache-control: no-cache
+{"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}
+
+16:03:45.513 [main]  WARN  com.intuit.karate - http response code: 404, response: {"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}, request: POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/window/fullscreen
+16:03:45.516 [main]  DEBUG com.intuit.karate - request:
+19 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+19 > Content-Type: application/json; charset=UTF-8
+19 > Content-Length: 60
+19 > Host: localhost:9515
+19 > Connection: Keep-Alive
+19 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+19 > Accept-Encoding: gzip,deflate
+{"script":"return document.body.style.zoom='85%'","args":[]}
+
+16:03:45.516 [main]  DEBUG com.intuit.karate - response time in milliseconds: 0
+19 < 404
+19 < Content-Length: 962
+19 < Content-Type: application/json; charset=utf-8
+19 < cache-control: no-cache
+{"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}
+
+16:03:45.516 [main]  WARN  com.intuit.karate - http response code: 404, response: {"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}, request: POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+16:03:46.528 [main]  DEBUG com.intuit.karate - request:
+20 > POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
+20 > Content-Type: application/json; charset=UTF-8
+20 > Content-Length: 53
+20 > Host: localhost:9515
+20 > Connection: Keep-Alive
+20 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.12)
+20 > Accept-Encoding: gzip,deflate
+{"script":"return window.scrollBy(0, 480)","args":[]}
+
+16:03:46.529 [main]  DEBUG com.intuit.karate - response time in milliseconds: 1
+20 < 404
+20 < Content-Length: 962
+20 < Content-Type: application/json; charset=utf-8
+20 < cache-control: no-cache
+{"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}
+
+16:03:46.529 [main]  WARN  com.intuit.karate - http response code: 404, response: {"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tchromedriver!GetHandleVerifier [0x7ff7b8393045+14585]\n\tchromedriver!GetHandleVerifier [0x7ff7b83930b0+145f0]\n\tchromedriver!(No symbol) [0x7ff7b80fd966]\n\tchromedriver!(No symbol) [0x7ff7b8148a93]\n\tchromedriver!(No symbol) [0x7ff7b81805a2]\n\tchromedriver!(No symbol) [0x7ff7b817a7f1]\n\tchromedriver!(No symbol) [0x7ff7b8179aa3]\n\tchromedriver!(No symbol) [0x7ff7b80c6565]\n\tchromedriver!GetHandleVerifier [0x7ff7b869ac5d+31c19d]\n\tchromedriver!GetHandleVerifier [0x7ff7b869536d+3168ad]\n\tchromedriver!GetHandleVerifier [0x7ff7b86b7d8a+3392ca]\n\tchromedriver!GetHandleVerifier [0x7ff7b83af445+30985]\n\tchromedriver!GetHandleVerifier [0x7ff7b83b84dc+39a1c]\n\tchromedriver!(No symbol) [0x7ff7b80c532a]\n\tchromedriver!GetHandleVerifier [0x7ff7b87f3928+474e68]\n\tKERNEL32!BaseThreadInitThunk [0x7ffc0d89e8d7+17]\n\tntdll!RtlUserThreadStart [0x7ffc0ebec48c+2c]\n"}}, request: POST http://localhost:9515/session/0d3ec1abdcb74dd57e3b74d1741b5297/execute/sync
